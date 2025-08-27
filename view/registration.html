@@ -1,0 +1,81 @@
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="../cssfile/style.css">
+
+  <head>
+    <title>Form Example</title>
+  </head>
+
+<body>
+  <div class="container">
+    <form>
+      <div class="left">
+        <h2>General Infomation</h2>
+        <select name="title" id="title">
+          <option value="" selected>Title</option>
+          <option value="mr">Mr.</option>
+          <option value="mrs">Mrs.</option>
+          <option value="ms">Ms.</option>
+          <option value="dr">Dr.</option>
+        </select>
+        <div class="row">
+          <input type="text" placeholder="First Name" name="firstName" />
+          <input type="text" placeholder="Last Name" name="lastName" />
+        </div>
+        <select name="position" id="position">
+          <option value="" selected>Position</option>
+          <option value="manager">Manager</option>
+          <option value="developer">Developer</option>
+          <option value="designer">Designer</option>
+          <option value="other">Other</option>
+        </select>
+        <input type="text" placeholder="Company" name="company" />
+        <div class="row">
+          <input type="text" placeholder="Business Arena" name="businessArena" />
+          <select name="employees" id="employees">
+            <option value="" selected>Employees</option>
+            <option value="1-10">1-10</option>
+            <option value="11-50">11-50</option>
+            <option value="51-200">51-200</option>
+            <option value="201-500">201-500</option>
+            <option value="500+">500+</option>
+          </select>
+        </div>
+      </div>
+      <div class="right">
+        <h2>Contact Details</h2>
+        <input type="text" placeholder="Street + Nr" name="street" />
+        <input type="text" placeholder="Additional Information" name="additionalInfo" />
+        <div class="row">
+          <input type="text" placeholder="Zip Code" name="zipCode" />
+          <select name="place" id="place">
+            <option value="" selected>Place</option>
+            <option value="city1">City 1</option>
+            <option value="city2">City 2</option>
+          </select>
+        </div>
+        <select name="country" id="country">
+          <option value="" selected>Country</option>
+          <option value="country1">Country 1</option>
+          <option value="country2">Country 2</option>
+        </select>
+        <div class="row">
+          <input type="text" placeholder="Code +" name="code" />
+          <input type="text" placeholder="Phone Number" name="phoneNumber" />
+        </div>
+        <input type="email" placeholder="Your Email" name="email" />
+        <label class="checkbox-label">
+          <input id="checkboxx" type="checkbox" name="terms">
+          I do accept the <a href="#">Terms and Conditions</a> of your site.
+        </label>
+        <button type="submit">Register Badge</button>
+      </div>
+    </form>
+  </div>
+</body>
+
+</html>
